@@ -1,1 +1,8 @@
-
+            "{
+              'event':
+              'deployment',
+              'timestamp':
+              '${{
+              github.event.head_commit.timestamp
+              }}'
+            }"
